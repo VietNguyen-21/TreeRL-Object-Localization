@@ -1,0 +1,18 @@
+# Core numerical/data stack
+numpy
+pandas
+matplotlib
+Pillow
+tqdm
+
+# Deep learning stack
+# Install the CUDA build matching your GPU/driver if needed.
+torch
+torchvision
+
+# Web demo UI
+gradio
+
+# Optional: only needed for Selective Search / EdgeBoxes / BING baseline cells.
+# Do not install together with opencv-python/opencv-python-headless.
+opencv-contrib-python
